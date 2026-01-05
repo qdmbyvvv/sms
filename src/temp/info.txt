@@ -1,0 +1,17 @@
+1NEpRc8OYKsz7ApCSgV4Ymuo6O2KECQVcHObOovz
+
+
+
+
+kadamovkamron6@gmail.com
+
+
+
+
+{
+    "message": "token_generated",
+    "data": {
+        "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3NzAyMDkxMzAsImlhdCI6MTc2NzYxNzEzMCwicm9sZSI6InRlc3QiLCJzaWduIjoiOWJmNWQwOGM5YzJlNTNkOTI0ZTY2OWE2NmYwN2U2YzM0ZDJmMjI0MTgwY2UzYmM5N2Y1ZDZkN2VhNTdkMDA5MyIsInN1YiI6IjEzOTI1In0.wIHOXMzBb23GYKWtUl6kzx_wdfq4iJABZ_J15vscGno"
+    },
+    "token_type": "bearer"
+}
